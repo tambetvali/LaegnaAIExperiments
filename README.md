@@ -1181,3 +1181,8 @@ The user pastes everything into files and runs it.
 - AI accelerates the process but does not replace understanding  
 
 This chapter shows how **equations**, **datasets**, and **AI assistance** combine to solve practical problems in a way accessible to any user.
+
+---
+
+You can read on at:
+- [Create an MCP](https://github.com/tambetvali/LaegnaAI-MCP).
